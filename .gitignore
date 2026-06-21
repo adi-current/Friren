@@ -1,0 +1,38 @@
+# ── Personal / sensitive — never commit these ──────────────────────────────
+voice_profile.npy
+friren.db
+friren.log
+*.log
+
+# ── Large third-party model files — users download these themselves ───────
+# (see README for download instructions)
+*.onnx
+*.onnx.json
+
+# ── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ── Virtual environments ────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ── Editor / OS cruft ────────────────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── OneDrive / sync artifacts ────────────────────────────────────────────────
+*.tmp
+~$*

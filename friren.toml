@@ -1,0 +1,29 @@
+[voice]
+whisper_model        = "small"
+whisper_device       = "cpu"
+whisper_compute_type = "int8"
+ollama_model         = "phi3"
+voice_model          = "en_US-amy-medium.onnx"
+sample_rate          = 16000
+vad_silence_ms       = 800
+vad_max_seconds      = 10
+vad_energy_threshold = 300
+similarity_threshold = 0.68
+voice_profile_path   = "voice_profile.npy"
+
+[llm]
+history_turns = 6
+
+[pet]
+sensor_poll_ms         = 3000
+idle_sleep_threshold_s = 600
+annoy_switch_count     = 10
+annoy_window_s         = 60
+yawn_duration_ms       = 3000
+poked_duration_ms      = 1200
+
+[paths]
+sprites_dir = "assets/sprites"
+sounds_dir  = "assets/sounds"
+db_path     = "friren.db"
+log_path    = "friren.log"

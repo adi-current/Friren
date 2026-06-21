@@ -1,0 +1,10 @@
+PyQt5>=5.15
+faster-whisper>=1.0
+ollama>=0.2
+sounddevice>=0.4
+numpy>=1.24
+scipy>=1.10
+piper-tts>=1.2
+resemblyzer>=0.1.1
+soundfile>=0.12
+tomli>=2.0; python_version < "3.11"
