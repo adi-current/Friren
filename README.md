@@ -12,13 +12,13 @@ verification means only your enrolled voice triggers a response.
 
 - Animated desktop pet with 11 visual states (idle, walking, sleeping,
   yawning, annoyed, listening, thinking, speaking, poked, sitting, cheering)
-- Voice-activated conversation — double-click to talk, she listens,
+- Voice-activated conversation double-click to talk, she listens,
   thinks, and replies out loud
-- Speaker verification — only responds to your enrolled voice
+- Speaker verification only responds to your enrolled voice
 - Expandable command system (open apps, check the time, etc.) — adding
   a new command is a few lines in `plugins/`
 - Conversation memory across turns (SQLite-backed)
-- Fully local — no data leaves your machine
+- Fully local no data leaves your machine
 
 ## Requirements
 
@@ -93,7 +93,7 @@ friren/
 
 ## Configuration
 
-All tunables live in `friren.toml` — similarity threshold for speaker
+All tunables live in `friren.toml` similarity threshold for speaker
 verification, model choice, sensor polling rate, behavior timings, and
 more. No code changes needed for most adjustments.
 
@@ -110,7 +110,7 @@ def open_spotify() -> str:
     return "Opening Spotify."
 ```
 
-Drop the file in `plugins/` — it's auto-discovered at startup.
+Drop the file in `plugins/` it's auto-discovered at startup.
 
 ## Adding new visual states
 
@@ -121,7 +121,7 @@ name in `core/state_machine.py`.
 ## Known limitations
 
 - CPU-only inference is slow (several seconds to tens of seconds per
-  reply depending on model size and hardware) — see `friren.toml` to
+  reply depending on model size and hardware) see `friren.toml` to
   try a smaller/faster Ollama model
 - Sensor module (idle time, active window) is Windows-only currently
 - Fixed canvas size sprites only — no dynamic scaling yet
